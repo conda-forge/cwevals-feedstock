@@ -1,5 +1,5 @@
 context:
-  version: "0.0.1b3"
+  version: "0.0.1b4"
 
 package:
   name: cwevals
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/cwevals/cwevals-${{ version }}.tar.gz
-  sha256: 2647ffa8338634db70e9cbd1d9232f0a62f2b7d7b2c5d8a2f0bb750d4aeced45
+  sha256: 583b1b0f22163c00a90a92505d709136940c504be25ec21939c45e6e111d69e1
 
 build:
   noarch: python
